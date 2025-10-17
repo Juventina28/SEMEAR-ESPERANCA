@@ -1,6 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\DonationController;
+use App\Http\Controllers\CampaignController;
+
 
 /*
 |--------------------------------------------------------------------------
@@ -18,3 +21,5 @@ Route::get('/', function () {
 });
 
 Route::get('/test', fn()=>"Hello Juventina!");
+Route::get('/campaigns', [CampaignController::class, 'index']);
+Route::get('/donations', [DonationController::class, 'index']);
